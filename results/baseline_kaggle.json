@@ -1,0 +1,29 @@
+{
+  "dataset": "kaggle_chest_xray_pneumonia",
+  "model": "resnet18_pretrained",
+  "epochs": 3,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "batch_size": 32,
+  "seed": 42,
+  "val_split": 0.15,
+  "val": {
+    "acc": 0.995,
+    "f1": 0.996
+  },
+  "test": {
+    "loss": 0.819,
+    "acc": 0.837,
+    "f1": 0.884,
+    "confusion_matrix": [
+      [
+        133,
+        101
+      ],
+      [
+        1,
+        389
+      ]
+    ]
+  }
+}
