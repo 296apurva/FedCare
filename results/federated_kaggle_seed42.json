@@ -1,0 +1,25 @@
+{
+  "dataset": "kaggle_chest_xray_pneumonia",
+  "model": "resnet18_pretrained",
+  "clients": 3,
+  "rounds": 3,
+  "local_epochs": 1,
+  "lr": 0.0001,
+  "seed": 42,
+  "server_seeded": true,
+  "test": {
+    "loss": 0.8684005034991946,
+    "acc": 0.7948717948717948,
+    "f1": 0.8587196467991169,
+    "confusion_matrix": [
+      [
+        107,
+        127
+      ],
+      [
+        1,
+        389
+      ]
+    ]
+  }
+}

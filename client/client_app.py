@@ -15,7 +15,7 @@ app = ClientApp()
 def load_partition(partition_id):
     items = list_images(f"{cfg.DATA_DIR}/train")
     train_items, _ = split_train_val(items)      # same split as the baseline
-    parts = split_into_clients(train_items, n_clients=cfg.NUM_CLIENTS, seed=cfg.SEED)
+    parts = split_into_clients(train_items, n_clients=cfg.NUM_CLIENTS, seed=cfg.PARTITION_SEED)
     return parts[partition_id]
 
 @app.train()

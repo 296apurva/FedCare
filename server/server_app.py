@@ -40,6 +40,7 @@ def main(grid: Grid, context: Context) -> None:
     if os.path.exists(LOG_PATH):
         os.remove(LOG_PATH)                       # fresh log for each run
 
+    torch.manual_seed(cfg.SEED)
     global_model = get_model(pretrained=True)     # starting global model
     arrays = ArrayRecord(global_model.state_dict())
 
